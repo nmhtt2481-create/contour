@@ -27,3 +27,13 @@
 web/index.html — 9E9BE555CD9A485B65AD1FDCBA696530EB6B376418CAAE727DB662D4CADCDBE8
 web/app.js — 0F9AE241C08F897A60A498C1D5E7B179080D458C4A601B0A314261A2833DD8CE
 web/style.css — 92003226F0BC696FF07EBA302874D5BEDC31C217458D07B49941890BA89C9136
+
+Где взять SHA:
+- SHA-256 файлов — это контрольные суммы содержимого файлов. В Windows:
+  Get-FileHash -Algorithm SHA256 web/index.html, web/app.js, web/style.css
+  В Linux/macOS: sha256sum web/index.html web/app.js web/style.css
+  Значения должны совпасть с разделом выше.
+- SHA коммита GitHub — в истории коммитов
+  https://github.com/nmhtt2481-create/contour/commits/main
+  или командой git rev-parse HEAD в папке проекта. SHA коммита меняется
+  после каждого нового коммита, поэтому в отчёте указан способ его получить.
