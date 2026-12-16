@@ -1,0 +1,10 @@
+runtime/
+*.sqlite3
+*.sqlite3-*
+*.eml
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+AGENTS.md
